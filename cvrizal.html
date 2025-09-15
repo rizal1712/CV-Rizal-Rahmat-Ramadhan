@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Rizal Rahmat Ramadhan</title>
+  <style>
+    /* ===== CSS RESET (small) ===== */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+
+    :root{ --bg:#0f1115;--card:#12151c;--muted:#9aa3b2;--ink:#e8ecf2;--accent:#3aa0ff;--chip:#1a1f2a;--rule:#202635; }
+
+    body{ font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,"Helvetica Neue",Arial,Noto Sans,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol"; background:var(--bg);color:var(--ink);line-height:1.5; -webkit-font-smoothing: antialiased; padding:24px; }
+
+    .page{ max-width:980px;margin:0 auto;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0)),var(--card);border:1px solid var(--rule);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35);overflow:hidden; }
+
+    /* ===== Header ===== */
+    header{ display:grid;grid-template-columns:1fr auto;gap:16px;padding:28px 28px 16px;background:radial-gradient(1200px 400px at 10% -10%,rgba(58,160,255,.18),transparent),radial-gradient(800px 400px at 90% -20%,rgba(88,175,255,.12),transparent);border-bottom:1px solid var(--rule); }
+    .identity h1{font-size:28px;margin:0 0 2px;letter-spacing:.3px;} .identity h1 span{color:var(--accent);} .identity .role{margin:0;color:var(--muted);font-weight:500;}
+    .contacts{display:grid;gap:4px;font-size:14px;text-align:right;align-content:center;} .contacts a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--rule);} .contacts a:hover{color:var(--accent);}  
+
+    /* ===== Sections ===== */
+    main{display:grid;grid-template-columns:2.2fr 1fr;gap:24px;padding:20px 28px 28px;} section{margin-bottom:14px;} h2{text-transform:uppercase;font-size:15px;letter-spacing:.12em;color:var(--muted);font-weight:700;margin:18px 0 10px;} .card{background:var(--chip);border:1px solid var(--rule);border-radius:14px;padding:14px 16px;} .summary{font-size:15px;color:#d9dee6;}
+
+    /* ===== Experience list ===== */
+    .item{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:12px 0;border-bottom:1px dashed var(--rule);} .item:last-child{border-bottom:none;} .when{color:var(--muted);font-size:13px;white-space:nowrap;} .title{font-weight:700;} .org{color:var(--muted);} .bullets{margin:6px 0 0;padding-left:18px;} .bullets li{margin:4px 0;}
+
+    /* ===== Skills chips ===== */
+    .chips{display:flex;flex-wrap:wrap;gap:8px;} .chip{padding:6px 10px;font-size:13px;border-radius:999px;background:#111623;border:1px solid var(--rule);}  
+
+    /* ===== Footer ===== */
+    footer{border-top:1px solid var(--rule);padding:10px 28px 20px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;align-items:center;} .print-btn{appearance:none;background:var(--accent);color:#08101c;border:0;padding:8px 12px;border-radius:10px;font-weight:700;cursor:pointer;}
+
+    /* ===== Responsive ===== */
+    @media(max-width:800px){main{grid-template-columns:1fr;} .contacts{text-align:left;} header{grid-template-columns:1fr;}}
+
+    /* ===== Print (A4) ===== */
+    @media print{ :root{--bg:#fff;--card:#fff;--ink:#000;--muted:#333;--rule:#ddd;} body{background:white;padding:0;} .page{border:0;border-radius:0;box-shadow:none;} .print-btn{display:none;} }
+  </style>
+</head>
+<body>
+  <div class="page" role="document">
+    <header>
+      <div class="identity">
+        <h1><span>RIZAL RAHMAT</span> RAMADHAN</h1>
+        <p class="role">Telecommunications Engineer • Network / RF / FTTx / NOC / IT Infrastructure</p>
+      </div>
+      <div class="contacts">
+        <div>Tangerang, Banten</div>
+        <div><a href="tel:+6282390857219">+62 823 9085 7219</a></div>
+        <div><a href="mailto:rizalrahmatramadhan5@gmail.com">rizalrahmatramadhan5@gmail.com</a></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== LEFT COLUMN ===== -->
+      <div>
+        <section>
+          <h2>About Me</h2>
+          <div class="card summary">
+            I am a graduate of D4 Telecommunication Engineering from Politeknik Negeri Padang, passionate about learning new things, detail‑oriented, and eager to pursue a career in the telecommunication and IT industry. Currently working as an Onsite Engineer at PT Aplikanusa Lintasarta, with experience managing network assets, VPN services, and troubleshooting branch office issues. Open to roles such as Network Engineer, Network Security, FTTx Drafter, RF Engineer, NOC, IT Infrastructure, and Survey & Design FTTH.
+          </div>
+        </section>
+
+        <section>
+          <h2>Work Experience</h2>
+          <div class="card">
+            <div class="item">
+              <div>
+                <div class="title">Onsite Engineer</div>
+                <div class="org">PT. Aplikanusa Lintasarta — Tangerang, Banten</div>
+                <ul class="bullets">
+                  <li>Provided end‑to‑end solutions in Information and Communication Technology (ICT).</li>
+                  <li>Maintained ICT assets at AirNav Indonesia Head Office.</li>
+                  <li>Performed first‑level troubleshooting for complaints from branch offices.</li>
+                  <li>Managed FortiGate 200F and 100F for VPN services in the AirNav project.</li>
+                  <li>Monitored AirNav network dashboards using PRTG.</li>
+                  <li>Coordinated with EoS and branch PICs to handle internet and VPN disruptions.</li>
+                  <li>Performed periodic access checks for each branch office.</li>
+                  <li>Compiled monthly disruption reports for all branches.</li>
+                </ul>
+              </div>
+              <div class="when">Feb 2024 – Present</div>
+            </div>
+
+            <div class="item">
+              <div>
+                <div class="title">Radio Frequency Intern</div>
+                <div class="org">PT. Indo Human Resources — South Tangerang, Banten</div>
+                <ul class="bullets">
+                  <li>Created drive‑test measurement route plans using MapInfo and Google Earth.</li>
+                  <li>Analyzed network quality results using NEMO Analyze (H3I KPI).</li>
+                  <li>Checked network quality using G‑NetTrack for static quality measurements (H3I).</li>
+                  <li>Prepared measurement reports using Microsoft Excel for H3I operator.</li>
+                  <li>Conducted drive‑test quality measurements for H3I on Tanah Abang – Rangkasbitung KRL line (Nemo Handy).</li>
+                  <li>Conducted drive‑test quality measurements for XL Axiata in Bekasi, Cikarang & Karawang (TEMS Investigation).</li>
+                </ul>
+              </div>
+              <div class="when">Aug 2022 – Dec 2022</div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Training & Courses</h2>
+          <div class="card">
+            <div class="item">
+              <div>
+                <div class="title">Cloud Computing Trainee</div>
+                <div class="org">Bangkit Academy by Google, GoTo, Traveloka — Jakarta, Indonesia</div>
+                <ul class="bullets">
+                  <li>Basics of web programming; built a personal site locally.</li>
+                  <li>Back‑end development with JavaScript & REST APIs; implemented a working API.</li>
+                  <li>Completed labs on GCSB & Coursera; deployed services on Google Cloud.</li>
+                  <li>Capstone: Routeco app — Node.js backend hosted on Google Compute Engine.</li>
+                </ul>
+              </div>
+              <div class="when">Feb 2022 – Jun 2022</div>
+            </div>
+
+            <div class="item">
+              <div>
+                <div class="title">Radio Frequency Engineer Trainee</div>
+                <div class="org">VSGA Kominfo with Politeknik Negeri Padang — Padang, Indonesia</div>
+                <ul class="bullets">
+                  <li>Fundamentals of cellular networks and KPI concepts.</li>
+                  <li>Bad‑spot analysis & optimization for cellular quality.</li>
+                  <li>Drive‑test methodology and final project with optimization recommendations.</li>
+                </ul>
+              </div>
+              <div class="when">Feb 2021 – Jun 2021</div>
+            </div>
+
+            <div class="item">
+              <div>
+                <div class="title">Radio Network Planning Trainee</div>
+                <div class="org">T5G — Jakarta, Indonesia</div>
+                <ul class="bullets">
+                  <li>Essentials of radio network planning and link budget calculations.</li>
+                  <li>Worked with Atoll for RNP tasks.</li>
+                  <li>Designed a cellular network for Padang City using Atoll.</li>
+                </ul>
+              </div>
+              <div class="when">Jun 2021</div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== RIGHT COLUMN ===== -->
+      <aside>
+        <section>
+          <h2>Organizations</h2>
+          <div class="card">
+            <div class="item" style="grid-template-columns: 1fr auto;">
+              <div>
+                <div class="title">Member, R&D Department</div>
+                <div class="org">WAMAKOM — Padang, Indonesia</div>
+                <ul class="bullets">
+                  <li>Curated and shared up‑to‑date technology insights for Telecommunication students.</li>
+                  <li>Deputy Chair, National Seminar committee (Time Management for Students).</li>
+                </ul>
+              </div>
+              <div class="when">Dec 2019 – Dec 2020</div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="card">
+            <div class="item" style="grid-template-columns: 1fr auto;">
+              <div>
+                <div class="title">Bachelor of Applied Science (D4), Telecommunication Engineering — Department of Electrical Engineering</div>
+                <div class="org">Politeknik Negeri Padang — Padang, Indonesia</div>
+                <div class="muted">GPA 3.85</div>
+                <div class="muted">Final project: Voice service quality analysis on VoLTE and CSFB technologies</div>
+                <div class="muted">Relevant coursework: Basic Programming, Embedded Systems, Communication Networks, Computer Networks, Cellular Networks, Antennas, Transmission Lines, Fiber Optics.</div>
+              </div>
+              <div class="when">Jun 2019 – Aug 2023</div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Skills</h2>
+          <div class="card">
+            <div style="margin-bottom:8px; font-weight:700;">Projects</div>
+            <ul class="bullets">
+              <li>(2024) Managed FortiGate VPN services — AirNav Indonesia project</li>
+              <li>(2022) RF Engineer — MoCN (IOH) & H3I projects</li>
+            </ul>
+
+            <div style="margin:10px 0 6px; font-weight:700;">Certifications</div>
+            <div class="chips">
+              <span class="chip">BNSP RF Engineer</span>
+              <span class="chip">Fortinet NSE 3</span>
+              <span class="chip">CCNA: SRWE</span>
+              <span class="chip">CCNA: EN‑SA</span>
+              <span class="chip">Cisco Endpoint Security</span>
+              <span class="chip">Atoll for RNP</span>
+              <span class="chip">Google Cloud (Bangkit)</span>
+            </div>
+
+            <div style="margin:10px 0 6px; font-weight:700;">Tools</div>
+            <div class="chips">
+              <span class="chip">TEMS (Discovery/Investigation/Pocket)</span>
+              <span class="chip">Nemo</span>
+              <span class="chip">Fortinet</span>
+              <span class="chip">Cisco</span>
+              <span class="chip">Google Earth</span>
+              <span class="chip">MapInfo</span>
+              <span class="chip">Atoll</span>
+              <span class="chip">Google Cloud Platform (GCP)</span>
+            </div>
+
+            <div style="margin:10px 0 6px; font-weight:700;">Hard Skills</div>
+            <div class="chips">
+              <span class="chip">2G/3G/4G Concepts</span>
+              <span class="chip">OSI Layer</span>
+              <span class="chip">Routing Protocols</span>
+              <span class="chip">Firewall</span>
+              <span class="chip">Fiber Optic Topology</span>
+              <span class="chip">Network Optimization</span>
+              <span class="chip">Network Monitoring</span>
+              <span class="chip">Network Planning</span>
+            </div>
+
+            <div style="margin:10px 0 6px; font-weight:700;">Soft Skills</div>
+            <div class="chips">
+              <span class="chip">Problem Solving</span>
+              <span class="chip">Teamwork</span>
+              <span class="chip">Time Management</span>
+              <span class="chip">Adaptability</span>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      <span>Last updated: 16 September 2025</span>
+      <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    </footer>
+  </div>
+</body>
+</html>
